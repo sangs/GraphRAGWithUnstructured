@@ -1,42 +1,5 @@
-# Latest working example of Unstructured and AstraDB 
-
-https://datastax.github.io/graph-rag/examples/lazy-graph-rag/#using-lazy-graphrag-in-langchain
-
-https://docs.datastax.com/en/astra-db-serverless/integrations/unstructured-io.html
-
-https://colab.research.google.com/drive/1mKGg_FUQXRkGANqeQaXlDZGcoiBJVQSu#scrollTo=uUO9IeSkVscL
-
-
-Why DataStax GraphRetriever?
-https://datastax.github.io/graph-rag/?h=vector+nodes#example-langchain-retriever-combining-vector-and-graph-traversal
-
-
-# Simple Traversal and visualization
-https://datastax.github.io/graph-rag/guide/get-started/#simple-traversal
-
-
-#Youtube of this code:
-https://www.youtube.com/watch?v=0EogKNU_BPU
-
-#Notebook version of this code to run in Colab: 
-https://colab.research.google.com/github/Unstructured-IO/notebooks/blob/main/notebooks/Unstructured_Partition_Endpoint_Quickstart.ipynb
-
-#Graph RAG with Unstructured and AstraDB
-# Original: https://colab.research.google.com/drive/1Eq9trtE2FFG9KKXwvHBvUAtMJkhxVBtV?usp=sharing#scrollTo=1njv2rIbSAk9
-# Copy: https://colab.research.google.com/drive/1J9Hbq8lii1HViJQh-1sFnpDzf1WAF516#scrollTo=Fw00Wd2BjdGw
-uv pip install langchain_astradb langchain_openai langchain_community pyvis "unstructured[pdf]"
-
-
-# Unstructured
-unstructured-client: This is the official Unstructured Python SDK for using their API services (as shown in your original instructions)
-unstructured[pdf]: This is for local PDF processing and other document types without needing the API
-
-#GraphRAG Transformers:
-https://datastax.github.io/graph-rag/guide/transformers/
-pip install "langchain-graph-retriever[all]"
-
-#Lazy GraphRAG using GraphRAG Transformer
-https://datastax.github.io/graph-rag/examples/lazy-graph-rag/#create-documents-from-wikipedia-articles
+# GraphRAGWithUnstructured
+Graph RAG and RAG exploration with Unstructured from DataStax(IBM)
 
 
 
@@ -132,4 +95,4 @@ stats = enhanced_graphrag.get_document_stats()
 4. **Scalable Architecture**: Handles large document collections
 5. **Interactive Querying**: Real-time question answering
 
-The hybrid approach combines the best of both worlds: the semantic understanding of vector search with the structural relationships of graph traversal, enhanced by KeyBERT's keyword extraction!
+The hybrid approach combines the best of both worlds: the semantic understanding of vector search 
