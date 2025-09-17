@@ -1,0 +1,39 @@
+[project]
+name = "graphrag-unstructured-datastax"
+version = "0.1.0"
+description = "GraphRAG with Unstructured from DataStax"
+requires-python = ">=3.10"
+dependencies = [
+    "unstructured-client>=0.34.0",
+    "langchain-astradb>=0.6.0",
+    "langchain-openai>=0.3.0",
+    "langchain-community>=0.3.0",
+    "pyvis>=0.3.0",
+    "unstructured[pdf]>=0.18.0",
+    "langchain-graph-retriever[all]>=0.1.0",
+    "keybert>=0.8.0",
+    "python-dotenv>=1.0.0",
+    "astrapy>=2.0,<3.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.0",
+    "black>=22.0",
+    "isort>=5.0",
+    "flake8>=4.0",
+]
+
+[tool.black]
+line-length = 88
+target-version = ['py39']
+
+[tool.isort]
+profile = "black"
+line_length = 88
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
